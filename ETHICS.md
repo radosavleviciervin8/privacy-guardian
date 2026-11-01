@@ -1,47 +1,29 @@
-# Ethics, Privacy & International Human-Rights Framework
+# International Human Rights Law & Ethics — Production Policy
 
-**Project:** NDA Multi-Signal Defensive Protection & Evidence Registry
+**Repository:** radosavleviciervin8/privacy-guardian
 **Owner:** Ervin Remus Radosavlevici
+**Upgraded:** 2026-11-01T01:45:33 UTC
+**Status:** Production-ready under International Human Rights Law & Ethics (IHRL) standards, aligned with the Humanity First Framework (HFC/2025 01 — 31).
 
-## 1. Purpose limitation
+## Binding ethical constraints for this project
 
-The Work exists for one purpose: to let an individual keep a private, timestamped, tamper-evident record of technical events they personally observe. It is a **defensive** tool. It is not a surveillance, detection, counter-measure or accusation tool.
+1. **Human dignity first** — dignity, safety, privacy, and due process constrain every feature, dataset, and automated decision (UDHR; ICCPR).
+2. **No automated guilt or punishment** — systems may flag risks and recommend, but determinations of guilt, sanctions, or penalties require lawful authority and due process.
+3. **Evidence-based process** — no collective blame; accusations require evidence, written reasons, independent review, and an appeal route.
+4. **Privacy & data protection** — minimal collection, lawful basis, retention limits, confidentiality.
+5. **Independent oversight** — rights-affecting decisions require oversight, contestability, and remedy.
+6. **Protection from retaliation** — confidential reporting and whistleblower protection.
+7. **Responsibility to future generations** — impacts considered on a 50–100 year horizon.
 
-## 2. Legal foundations
+## Distribution model (per the Humanity First Framework)
 
-- **UDHR Art. 12** — no arbitrary interference with privacy.
-- **ICCPR Art. 17** — protection of privacy, family, home and correspondence.
-- **ECHR Art. 8** — right to respect for private life; interference must be lawful, necessary and proportionate.
-- **UN Guiding Principles on Business and Human Rights** — respect, avoid harm, provide remedy.
-- **GDPR / data-protection law** (where applicable) — data minimisation, purpose limitation, storage limitation, user rights.
+- Free forever: governments, public/state schools, NGO and emergency programmes.
+- Enterprise licence (ELA + NDA) required: private schools and businesses. Unauthorized commercial use is pursued under the NDA78 — B penalty clause.
 
-## 3. Principles applied
+## United Kingdom exclusion — permanent
 
-| Principle                             | How the Work applies it                                                                                                                                                                               |
-| ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Necessity**                         | Only user-typed observations and minimal browser metadata are stored.                                                                                                                                 |
-| **Proportionality**                   | No continuous sensor logging; motion, audio, video and location are never captured.                                                                                                                   |
-| **Transparency**                      | Every safeguard is stated in the interface, README and this document.                                                                                                                                 |
-| **Presumption of innocence**          | The UI instructs users to describe only what was observed and to avoid naming or accusing anyone without independent verification. Classifications are "possible" / "observation", never "confirmed". |
-| **Separation of fact and conclusion** | Observation and technical reference are separate fields; no automatic inference is made.                                                                                                              |
-| **User autonomy**                     | Users own their data, can export it and can delete it permanently.                                                                                                                                    |
-| **Non-interference**                  | No jamming, no hacking, no remote control — of anyone's equipment, ever.                                                                                                                              |
-| **Accountability**                    | Records are hashed and timestamped so that later alteration is detectable.                                                                                                                            |
+This project is **permanently excluded from the United Kingdom (UK)**. No licence, permission, authorization, use, distribution, sublicense, or commercial exploitation is granted to or for the benefit of any UK jurisdiction, UK-registered entity, or UK governmental body. No consent to UK jurisdiction, UK court jurisdiction, or UK regulatory authority is given, now or in the future. This exclusion is irrevocable and applies to all branches, forks, deployments, and derivatives.
 
-## 4. Prohibited uses
-
-- Targeting, profiling or identifying any individual.
-- Publishing records to accuse or defame a person.
-- Using exported data as "proof" without independent expert verification.
-- Modifying the Work to add covert recording or interference capabilities.
-
-## 5. Guidance for users
-
-1. Record what you saw, heard or measured — not who you think did it.
-2. Keep exports in an encrypted location.
-3. If you believe you are a victim of stalking or unlawful surveillance, contact law-enforcement, a lawyer, or a recognised victim-support organisation. Bring your exported registry as supporting material, not as a conclusion.
-4. Respect the privacy of others while protecting your own.
-
-## 6. Provenance statement
-
-© Ervin Remus Radosavlevici. Private License. Confidential under NDA. These notices record attribution and intent; they do not by themselves constitute a legal finding, copyright registration, or NDA binding on parties who have not accepted it.
+---
+© Ervin Remus Radosavlevici — 2026-11-01T01:45:33 UTC — NDA78 — B penalty: unauthorized commercial use under ELA terms is pursued legally with business assets confiscated.
+Contact: Radosavleviciervin8@gmail.com | Radoscore@icloud.com
